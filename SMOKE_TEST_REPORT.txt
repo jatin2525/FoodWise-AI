@@ -1,0 +1,17 @@
+FOODWISE AI — SMOKE TEST REPORT
+=================================
+
+A reduced synthetic-data execution was used to test:
+
+- global fallback generation and schema standardisation;
+- UK restaurant simulation and feature engineering;
+- chronological splitting;
+- regression model training and selection;
+- classification model training and selection;
+- metrics, tables and figures;
+- model-bundle and Excel export;
+- output ZIP creation;
+- Gradio application construction.
+
+The reduced run completed successfully. The numerical values from that run are
+not included as dissertation results because they were produced from synthetic data.
